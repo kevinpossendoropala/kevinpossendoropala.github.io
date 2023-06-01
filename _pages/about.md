@@ -2,14 +2,13 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
+subtitle: <a href='#'>Affiliations</a>kevinpala@usp.br
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   address: >
-    <p>3040,FMA</p>
     <p>Instituto de Física, Universidade de São Paulo,Rua do Matão 1371, 05508-090</p>
     <p>São Paulo, SP, Brazil</p>
 
