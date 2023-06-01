@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   address: >
-    <p>Instituto de Física, Universidade de São Paulo,Rua do Matão 1371, 05508-090</p>
+    <p>Instituto de Física, Universidade de São Paulo</p>
     <p>São Paulo, SP, Brazil</p>
 
 news: true  # includes a list of news items
