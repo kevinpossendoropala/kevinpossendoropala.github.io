@@ -6,8 +6,8 @@ subtitle: <a href='#'>Affiliations</a>kevinpala@usp.br
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image: 'prof_pic.jpg'
+  image_circular: true # crops the image to make it circular
   address: >
     <p>Instituto de Física, Universidade de São Paulo</p>
     <p>São Paulo, SP, Brazil</p>
