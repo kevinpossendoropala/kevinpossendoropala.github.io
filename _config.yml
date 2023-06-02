@@ -270,7 +270,7 @@ display_tags: ['formatting', 'images', 'links', 'math', 'code'] # these tags wil
 scholar:
 
   last_name: [Pala]
-  first_name: [Kevin, P.]
+  first_name: ["Kevin", "Kevin P.","K. P.","Kevin P. ","K. P. "]
 
   style: apa
   locale: en
