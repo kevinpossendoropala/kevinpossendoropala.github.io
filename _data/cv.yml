@@ -45,7 +45,6 @@
   type: nested_list
   contents:
     - title: Heavy-Ion Collisions.
-
     - title: Hydrodynamic simulations.
 
 
