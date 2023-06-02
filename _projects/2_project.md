@@ -9,7 +9,4 @@ category: work
 
 Project presented at RETINHA 29 in 2022 (CBPF, Rio de Janeiro, RJ)
     
----
-pdf_local: "/kevinpossendoropala.github.io/assets/pdf/r29.pdf"
----
-{% pdf {{ page.pdf_local }} no_link %}
+<object data="{{ site.url }}{{ site.baseurl }}/assets/pdf/r29.pdf" width="1000" height="1000" type='application/pdf'></object>
