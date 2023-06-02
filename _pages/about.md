@@ -18,4 +18,4 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-PhD Student at Universidade de São Paulo. Interested in Heavy-Ion Collisions and relativistic hydrodynamic simulations.
+PhD Student at Universidade de São Paulo. Interested in Heavy-Ion Collisions and Relativistic Hydrodynamic Simulations.
