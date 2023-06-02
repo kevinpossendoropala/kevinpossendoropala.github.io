@@ -1,7 +1,7 @@
 ---
 layout: page
 title: QCD Phase Diagram
-description: QCD Phase Diagram illustration
+description: 
 img: assets/img/grey.jpg
 importance: 1
 category: work

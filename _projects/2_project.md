@@ -1,7 +1,7 @@
 ---
 layout: page
 title: RETINHA 29 presentation
-description: Project presented at RETINHA 29 
+description: 
 img: assets/img/r29.jpg
 importance: 2
 category: work
