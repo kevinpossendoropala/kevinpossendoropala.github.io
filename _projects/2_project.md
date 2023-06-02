@@ -9,7 +9,4 @@ category: work
 
 Project presented at RETINHA 29 in 2022 (CBPF, Rio de Janeiro, RJ)
     
-<iframe src=r29.pdf
-                width="800"
-                height="500">
-        </iframe>
+<object data="../assets/pdf/document.pdf" width="1000" height="1000" type='application/pdf'></object>
