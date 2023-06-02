@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>kevinpala@usp.br
+subtitle: <a href='#'>kevinpala@usp.br</a>
 
 profile:
   align: right
