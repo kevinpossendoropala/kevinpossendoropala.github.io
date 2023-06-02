@@ -44,8 +44,10 @@
 - title: Academic Interests
   type: nested_list
   contents:
-    - title: Heavy-Ion Collisions.
-    - title: Hydrodynamic simulations.
+    - title: Topic 1.
+      items: 
+        - Description 1.
+        - Description 2.
 
 
 - title: Other Interests
